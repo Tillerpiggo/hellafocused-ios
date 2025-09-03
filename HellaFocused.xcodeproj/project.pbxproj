@@ -11,6 +11,21 @@
 		02A702AB2E6805C4008EC0C2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A702AA2E6805C4008EC0C2 /* ContentView.swift */; };
 		02A702AD2E6805C8008EC0C2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 02A702AC2E6805C8008EC0C2 /* Assets.xcassets */; };
 		02A702B02E6805C8008EC0C2 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 02A702AF2E6805C8008EC0C2 /* Preview Assets.xcassets */; };
+		02A702D72E681964008EC0C2 /* TaskListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A702CA2E681964008EC0C2 /* TaskListView.swift */; };
+		02A702D82E681964008EC0C2 /* AddItemForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A702CB2E681964008EC0C2 /* AddItemForm.swift */; };
+		02A702D92E681964008EC0C2 /* ProjectListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A702CC2E681964008EC0C2 /* ProjectListView.swift */; };
+		02A702DA2E681964008EC0C2 /* TaskRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A702CD2E681964008EC0C2 /* TaskRow.swift */; };
+		02A702DB2E681964008EC0C2 /* TasksTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A702CE2E681964008EC0C2 /* TasksTab.swift */; };
+		02A702DC2E681964008EC0C2 /* ProgressPlaceholderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A702D02E681964008EC0C2 /* ProgressPlaceholderView.swift */; };
+		02A702DD2E681964008EC0C2 /* FocusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A702D22E681964008EC0C2 /* FocusView.swift */; };
+		02A702DE2E681964008EC0C2 /* FocusEmptyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A702D32E681964008EC0C2 /* FocusEmptyView.swift */; };
+		02A702DF2E681964008EC0C2 /* FocusTaskCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A702D42E681964008EC0C2 /* FocusTaskCard.swift */; };
+		02A702E02E681964008EC0C2 /* TaskUtilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A702D62E681964008EC0C2 /* TaskUtilities.swift */; };
+		02A702E42E681AB2008EC0C2 /* FocusStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A702E22E681AB2008EC0C2 /* FocusStore.swift */; };
+		02A702E52E681AB2008EC0C2 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A702E32E681AB2008EC0C2 /* AppStore.swift */; };
+		02A702EA2E681ABD008EC0C2 /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A702E72E681ABD008EC0C2 /* Project.swift */; };
+		02A702EB2E681ABD008EC0C2 /* MockData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A702E82E681ABD008EC0C2 /* MockData.swift */; };
+		02A702EC2E681ABD008EC0C2 /* Task.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A702E92E681ABD008EC0C2 /* Task.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +34,21 @@
 		02A702AA2E6805C4008EC0C2 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		02A702AC2E6805C8008EC0C2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		02A702AF2E6805C8008EC0C2 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		02A702CA2E681964008EC0C2 /* TaskListView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TaskListView.swift; sourceTree = "<group>"; };
+		02A702CB2E681964008EC0C2 /* AddItemForm.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AddItemForm.swift; sourceTree = "<group>"; };
+		02A702CC2E681964008EC0C2 /* ProjectListView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProjectListView.swift; sourceTree = "<group>"; };
+		02A702CD2E681964008EC0C2 /* TaskRow.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TaskRow.swift; sourceTree = "<group>"; };
+		02A702CE2E681964008EC0C2 /* TasksTab.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TasksTab.swift; sourceTree = "<group>"; };
+		02A702D02E681964008EC0C2 /* ProgressPlaceholderView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProgressPlaceholderView.swift; sourceTree = "<group>"; };
+		02A702D22E681964008EC0C2 /* FocusView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FocusView.swift; sourceTree = "<group>"; };
+		02A702D32E681964008EC0C2 /* FocusEmptyView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FocusEmptyView.swift; sourceTree = "<group>"; };
+		02A702D42E681964008EC0C2 /* FocusTaskCard.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FocusTaskCard.swift; sourceTree = "<group>"; };
+		02A702D62E681964008EC0C2 /* TaskUtilities.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TaskUtilities.swift; sourceTree = "<group>"; };
+		02A702E22E681AB2008EC0C2 /* FocusStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FocusStore.swift; sourceTree = "<group>"; };
+		02A702E32E681AB2008EC0C2 /* AppStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		02A702E72E681ABD008EC0C2 /* Project.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Project.swift; sourceTree = "<group>"; };
+		02A702E82E681ABD008EC0C2 /* MockData.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MockData.swift; sourceTree = "<group>"; };
+		02A702E92E681ABD008EC0C2 /* Task.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Task.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -54,6 +84,11 @@
 				02A702A82E6805C4008EC0C2 /* HellaFocusedApp.swift */,
 				02A702AA2E6805C4008EC0C2 /* ContentView.swift */,
 				02A702AC2E6805C8008EC0C2 /* Assets.xcassets */,
+				02A702E62E681ABD008EC0C2 /* Models */,
+				02A702D52E681964008EC0C2 /* Utilities */,
+				02A702E12E681AB2008EC0C2 /* Stores */,
+				02A702C82E681964008EC0C2 /* Views */,
+				02A702C52E681950008EC0C2 /* Preview Content */,
 				02A702AE2E6805C8008EC0C2 /* Preview Content */,
 			);
 			path = HellaFocused;
@@ -65,6 +100,81 @@
 				02A702AF2E6805C8008EC0C2 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		02A702C52E681950008EC0C2 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "Preview Content";
+			path = "../../../../../.Trash/Preview Content";
+			sourceTree = "<group>";
+		};
+		02A702C82E681964008EC0C2 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				02A702C92E681964008EC0C2 /* Tasks */,
+				02A702CF2E681964008EC0C2 /* Progress */,
+				02A702D12E681964008EC0C2 /* Focus */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		02A702C92E681964008EC0C2 /* Tasks */ = {
+			isa = PBXGroup;
+			children = (
+				02A702CA2E681964008EC0C2 /* TaskListView.swift */,
+				02A702CB2E681964008EC0C2 /* AddItemForm.swift */,
+				02A702CC2E681964008EC0C2 /* ProjectListView.swift */,
+				02A702CD2E681964008EC0C2 /* TaskRow.swift */,
+				02A702CE2E681964008EC0C2 /* TasksTab.swift */,
+			);
+			path = Tasks;
+			sourceTree = "<group>";
+		};
+		02A702CF2E681964008EC0C2 /* Progress */ = {
+			isa = PBXGroup;
+			children = (
+				02A702D02E681964008EC0C2 /* ProgressPlaceholderView.swift */,
+			);
+			path = Progress;
+			sourceTree = "<group>";
+		};
+		02A702D12E681964008EC0C2 /* Focus */ = {
+			isa = PBXGroup;
+			children = (
+				02A702D22E681964008EC0C2 /* FocusView.swift */,
+				02A702D32E681964008EC0C2 /* FocusEmptyView.swift */,
+				02A702D42E681964008EC0C2 /* FocusTaskCard.swift */,
+			);
+			path = Focus;
+			sourceTree = "<group>";
+		};
+		02A702D52E681964008EC0C2 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				02A702D62E681964008EC0C2 /* TaskUtilities.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		02A702E12E681AB2008EC0C2 /* Stores */ = {
+			isa = PBXGroup;
+			children = (
+				02A702E22E681AB2008EC0C2 /* FocusStore.swift */,
+				02A702E32E681AB2008EC0C2 /* AppStore.swift */,
+			);
+			path = Stores;
+			sourceTree = "<group>";
+		};
+		02A702E62E681ABD008EC0C2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				02A702E72E681ABD008EC0C2 /* Project.swift */,
+				02A702E82E681ABD008EC0C2 /* MockData.swift */,
+				02A702E92E681ABD008EC0C2 /* Task.swift */,
+			);
+			path = Models;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -137,8 +247,23 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				02A702D82E681964008EC0C2 /* AddItemForm.swift in Sources */,
+				02A702E02E681964008EC0C2 /* TaskUtilities.swift in Sources */,
+				02A702D92E681964008EC0C2 /* ProjectListView.swift in Sources */,
+				02A702DD2E681964008EC0C2 /* FocusView.swift in Sources */,
+				02A702DE2E681964008EC0C2 /* FocusEmptyView.swift in Sources */,
+				02A702E52E681AB2008EC0C2 /* AppStore.swift in Sources */,
 				02A702AB2E6805C4008EC0C2 /* ContentView.swift in Sources */,
+				02A702DC2E681964008EC0C2 /* ProgressPlaceholderView.swift in Sources */,
+				02A702EA2E681ABD008EC0C2 /* Project.swift in Sources */,
+				02A702E42E681AB2008EC0C2 /* FocusStore.swift in Sources */,
+				02A702DF2E681964008EC0C2 /* FocusTaskCard.swift in Sources */,
+				02A702DB2E681964008EC0C2 /* TasksTab.swift in Sources */,
+				02A702DA2E681964008EC0C2 /* TaskRow.swift in Sources */,
+				02A702EB2E681ABD008EC0C2 /* MockData.swift in Sources */,
 				02A702A92E6805C4008EC0C2 /* HellaFocusedApp.swift in Sources */,
+				02A702EC2E681ABD008EC0C2 /* Task.swift in Sources */,
+				02A702D72E681964008EC0C2 /* TaskListView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
